@@ -49,24 +49,24 @@ Arquitetura do Sistema: Monitoramento de Clima
 Descrição dos Componentes:
 1. Camada de Apresentação (ASP.NET Core MVC):
 
-Controllers: Gerenciam as requisições do usuário (Filtros, Troca de Cidade).
+* Controllers: Gerenciam as requisições do usuário (Filtros, Troca de Cidade).
 
-Views (Razor/Bootstrap): Renderizam o Dashboard, Gráficos (Chart.js) e Tabelas.
+* Views (Razor/Bootstrap): Renderizam o Dashboard, Gráficos (Chart.js) e Tabelas.
 
 2. Camada de Serviços (Services & Background Tasks):
 
-Weather Service: Cliente HTTP responsável por consumir a API externa (OpenWeather).
+* Weather Service: Cliente HTTP responsável por consumir a API externa (OpenWeather).
 
-Background Worker: Serviço que roda em segundo plano, executando a coleta periódica de dados sem interferir na navegação do usuário.
+* Background Worker: Serviço que roda em segundo plano, executando a coleta periódica de dados sem interferir na navegação do usuário.
 
 3. Camada de Dados (Repository Pattern):
 
-Repository: Abstrai a lógica de acesso a dados (Consultas com filtros e salvamento).
+* Repository: Abstrai a lógica de acesso a dados (Consultas com filtros e salvamento).
 
-Entity Framework Core: ORM que mapeia os objetos para o banco de dados.
+* Entity Framework Core: ORM que mapeia os objetos para o banco de dados.
 
-In-Memory Database: Banco de dados volátil utilizado para o ambiente de teste, garantindo rapidez e facilidade na execução sem dependências externas.
+* In-Memory Database: Banco de dados volátil utilizado para o ambiente de teste, garantindo rapidez e facilidade na execução sem dependências externas.
 
 4. Recursos Externos:
 
-OpenWeather API: Fonte de dados climáticos em tempo real.
+* OpenWeather API: Fonte de dados climáticos em tempo real.
