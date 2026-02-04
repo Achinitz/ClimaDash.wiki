@@ -47,7 +47,6 @@ Pressione F5 para compilar e rodar.
 #######################################################
 
 Arquitetura do Sistema: Monitoramento de Clima
-O sistema utiliza uma arquitetura baseada em Serviços e Background Tasks, onde a interface do usuário (Web) e o serviço de coleta (Worker) compartilham o mesmo domínio de dados.
 
 Descrição dos Componentes:
 1. Camada de Apresentação (ASP.NET Core MVC):
