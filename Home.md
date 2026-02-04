@@ -44,7 +44,7 @@ Pressione F5 para compilar e rodar.
 2. Variáveis de Ambiente
 * Certifique-se de configurar a chave da API no ambiente de destino:
 
-##############################################################################################################################
+#######################################################
 
 Arquitetura do Sistema: Monitoramento de Clima
 O sistema utiliza uma arquitetura baseada em Serviços e Background Tasks, onde a interface do usuário (Web) e o serviço de coleta (Worker) compartilham o mesmo domínio de dados.
