@@ -44,8 +44,6 @@ Pressione F5 para compilar e rodar.
 2. Variáveis de Ambiente
 * Certifique-se de configurar a chave da API no ambiente de destino:
 
-#######################################################
-
 Arquitetura do Sistema: Monitoramento de Clima
 
 Descrição dos Componentes:
