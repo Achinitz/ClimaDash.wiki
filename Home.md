@@ -1,3 +1,7 @@
+***** SITE PÚBLICADO EM MonsterASP.NET *****
+
+LINK DE ACESSO: http://weathertest.runasp.net/
+
 Antes de começar, certifique-se de ter instalado:
 
 * SDK .NET 8.0 (ou a versão utilizada no projeto)
